@@ -1,0 +1,6 @@
+{
+  "name": "TaktikMəşq — Futbol Məşq və Taktika Studiyası",
+  "description": "3 dəqiqəlik animasiyalı futbol məşqləri, komanda və idmançı idarəetməsi, konus məsafələri, xüsusi taktiki animasiya redaktoru və məşq təqvimi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
